@@ -1,2 +1,2 @@
-- [Consultar pokedex por región](https://github.com/htmike/oneDex/wiki/Consultar-pokedex--por-región)
+- [Consultar pokedex por región](https://github.com/htmike/oneDex/wiki/Consultar-pokedex-por-región)
 - [Consultar detalle de pokemon]
